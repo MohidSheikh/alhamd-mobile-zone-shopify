@@ -1,0 +1,78 @@
+<section class="alm-hero" aria-labelledby="alm-hero-heading-{{ section.id }}">
+  <div class="alm-container alm-hero__inner">
+    <div class="alm-hero__copy">
+      {% if section.settings.eyebrow != blank %}<p class="alm-eyebrow">{{ section.settings.eyebrow | escape }}</p>{% endif %}
+      <h1 id="alm-hero-heading-{{ section.id }}">{{ section.settings.heading | escape }}</h1>
+      {% if section.settings.body != blank %}<p class="alm-hero__body">{{ section.settings.body | escape | newline_to_br }}</p>{% endif %}
+      <div class="alm-hero__actions">
+        <a class="alm-button" href="{{ section.settings.primary_link | default: routes.all_products_collection_url }}">{{ section.settings.primary_label | escape }} <span aria-hidden="true">→</span></a>
+        {% if section.settings.secondary_label != blank %}
+          <a class="alm-button alm-button--light" href="{{ section.settings.secondary_link | default: routes.all_products_collection_url }}">{{ section.settings.secondary_label | escape }}</a>
+        {% endif %}
+      </div>
+      <div class="alm-hero__microcopy" aria-label="Shop categories">
+        <span>New phones</span><span>Pre-owned phones</span><span>Accessories</span>
+      </div>
+    </div>
+
+    <div class="alm-hero__visual" aria-hidden="true">
+      {% if section.settings.image != blank %}
+        {{ section.settings.image | image_url: width: 1400 | image_tag: class: 'alm-hero__photo', loading: 'eager' }}
+      {% else %}
+        <div class="alm-hero__chip alm-hero__chip--top"><small>Find your fit</small><strong>Made for your day</strong></div>
+        <svg class="alm-hero__device-art" viewBox="0 0 560 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="alm-phone-blue-{{ section.id }}" x1="156" y1="97" x2="377" y2="403" gradientUnits="userSpaceOnUse"><stop stop-color="#8DB9FF"/><stop offset=".48" stop-color="#3677EF"/><stop offset="1" stop-color="#16336F"/></linearGradient>
+            <linearGradient id="alm-phone-silver-{{ section.id }}" x1="322" y1="63" x2="451" y2="427" gradientUnits="userSpaceOnUse"><stop stop-color="#E7EDF7"/><stop offset=".52" stop-color="#9CA9BC"/><stop offset="1" stop-color="#334155"/></linearGradient>
+            <linearGradient id="alm-screen-{{ section.id }}" x1="212" y1="135" x2="336" y2="362" gradientUnits="userSpaceOnUse"><stop stop-color="#67A4FF"/><stop offset=".55" stop-color="#1D4ED8"/><stop offset="1" stop-color="#10234A"/></linearGradient>
+            <filter id="alm-shadow-{{ section.id }}" x="44" y="20" width="470" height="455" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="22"/></filter>
+          </defs>
+          <ellipse cx="285" cy="413" rx="178" ry="30" fill="#050B16" fill-opacity=".5" filter="url(#alm-shadow-{{ section.id }})"/>
+          <g transform="rotate(-14 233 260)">
+            <rect x="131" y="77" width="192" height="356" rx="36" fill="#080D16" stroke="#A7C7FF" stroke-opacity=".55" stroke-width="3"/>
+            <rect x="139" y="86" width="176" height="338" rx="29" fill="url(#alm-phone-blue-{{ section.id }})"/>
+            <path d="M151 344C188 300 215 331 240 278C261 234 284 225 312 243V397C312 412 300 424 285 424H168C153 424 141 412 141 397V364C145 358 148 351 151 344Z" fill="#0D1D3D" fill-opacity=".72"/>
+            <path d="M141 318C182 278 211 291 238 252C265 214 289 208 315 224" stroke="#D7E6FF" stroke-opacity=".72" stroke-width="2"/>
+            <rect x="198" y="94" width="58" height="15" rx="8" fill="#080D16"/>
+            <circle cx="294" cy="101" r="4" fill="#26344D"/>
+            <circle cx="163" cy="114" r="11" fill="#111827" stroke="#C6DAFF" stroke-opacity=".5" stroke-width="2"/>
+            <circle cx="191" cy="114" r="11" fill="#111827" stroke="#C6DAFF" stroke-opacity=".5" stroke-width="2"/>
+            <circle cx="163" cy="142" r="11" fill="#111827" stroke="#C6DAFF" stroke-opacity=".5" stroke-width="2"/>
+            <circle cx="191" cy="142" r="11" fill="#111827" stroke="#C6DAFF" stroke-opacity=".5" stroke-width="2"/>
+          </g>
+          <g transform="rotate(12 378 260)">
+            <rect x="297" y="59" width="168" height="363" rx="34" fill="#111827" stroke="#D4DDEB" stroke-opacity=".8" stroke-width="3"/>
+            <rect x="305" y="68" width="152" height="345" rx="27" fill="url(#alm-phone-silver-{{ section.id }})"/>
+            <rect x="312" y="75" width="138" height="331" rx="22" fill="url(#alm-screen-{{ section.id }})"/>
+            <circle cx="342" cy="106" r="12" fill="#101827" stroke="#C5D9FF" stroke-opacity=".5" stroke-width="2"/>
+            <circle cx="372" cy="106" r="12" fill="#101827" stroke="#C5D9FF" stroke-opacity=".5" stroke-width="2"/>
+            <circle cx="342" cy="136" r="12" fill="#101827" stroke="#C5D9FF" stroke-opacity=".5" stroke-width="2"/>
+            <path d="M324 331C356 284 381 327 405 278C422 244 435 236 449 241V385C449 397 440 406 428 406H334C322 406 313 397 313 385V348C317 342 321 336 324 331Z" fill="#0D1D3D" fill-opacity=".5"/>
+            <rect x="356" y="79" width="54" height="14" rx="7" fill="#101827"/>
+          </g>
+          <circle cx="103" cy="203" r="5" fill="#95BBFF"/>
+          <circle cx="477" cy="158" r="4" fill="#95BBFF" fill-opacity=".75"/>
+          <path d="M447 124L451 133L460 137L451 141L447 150L443 141L434 137L443 133L447 124Z" fill="#EAF2FF" fill-opacity=".85"/>
+        </svg>
+        <div class="alm-hero__chip alm-hero__chip--bottom"><small>AlHamd Mobile Zone</small><strong>Choose with confidence</strong></div>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "AlHamd hero",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "AlHamd Mobile Zone · Pakistan" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Your next phone, chosen with confidence." },
+    { "type": "textarea", "id": "body", "label": "Description", "default": "Explore new and pre-owned mobile phones, plus everyday accessories. Find the right fit for your needs." },
+    { "type": "text", "id": "primary_label", "label": "Primary button", "default": "Shop all phones" },
+    { "type": "url", "id": "primary_link", "label": "Primary button link" },
+    { "type": "text", "id": "secondary_label", "label": "Secondary button", "default": "Explore accessories" },
+    { "type": "url", "id": "secondary_link", "label": "Secondary button link" },
+    { "type": "image_picker", "id": "image", "label": "Optional hero image" }
+  ],
+  "presets": [{ "name": "AlHamd hero" }]
+}
+{% endschema %}

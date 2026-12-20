@@ -1,0 +1,25 @@
+/*
+ * ------------------------------------------------------------
+ * This footer group is editable through the Shopify Theme Editor.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "AlHamd footer",
+  "sections": {
+    "alm_footer": {
+      "type": "alm-footer",
+      "settings": {
+        "brand_name": "AlHamd Mobile Zone",
+        "tagline": "New and pre-owned mobile phones, plus useful accessories for everyday life.",
+        "shop_heading": "Explore",
+        "shop_menu": "",
+        "contact_heading": "Get in touch",
+        "contact_email": "",
+        "contact_phone": "",
+        "contact_address": ""
+      }
+    }
+  },
+  "order": ["alm_footer"]
+}

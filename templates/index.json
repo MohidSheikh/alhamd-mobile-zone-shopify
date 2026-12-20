@@ -1,0 +1,168 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: This file is managed by the Shopify Theme Editor.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "alm_hero": {
+      "type": "alm-hero",
+      "settings": {
+        "eyebrow": "AlHamd Mobile Zone · Pakistan",
+        "heading": "Your next phone, chosen with confidence.",
+        "body": "Explore new and pre-owned mobile phones, plus everyday accessories. Find the right fit for your needs.",
+        "primary_label": "Shop all phones",
+        "primary_link": "shopify://collections/all-new-phones",
+        "secondary_label": "Explore accessories",
+        "secondary_link": "shopify://collections/mobile-accessories"
+      }
+    },
+    "alm_trust": {
+      "type": "alm-trust-strip",
+      "settings": {
+        "first_title": "Genuine products",
+        "first_text": "Clear product details to help you choose.",
+        "second_title": "Customer support",
+        "second_text": "Get help with product questions.",
+        "third_title": "Secure shopping",
+        "third_text": "Checkout is handled by Shopify."
+      }
+    },
+    "alm_categories": {
+      "type": "alm-categories",
+      "blocks": {
+        "new_phones": {
+          "type": "category",
+          "settings": {
+            "visual": "new",
+            "eyebrow": "Latest arrivals",
+            "title": "All New Phones",
+            "description": "Explore new smartphones for work, play and everything in between.",
+            "collection": "all-new-phones",
+            "link": "shopify://collections/all-new-phones",
+            "link_label": "Explore new phones"
+          }
+        },
+        "used_phones": {
+          "type": "category",
+          "settings": {
+            "visual": "used",
+            "eyebrow": "More choice",
+            "title": "All Used Phones",
+            "description": "Find a pre-owned phone that suits your needs and budget.",
+            "collection": "all-used-phones",
+            "link": "shopify://collections/all-used-phones",
+            "link_label": "Explore used phones"
+          }
+        },
+        "accessories": {
+          "type": "category",
+          "settings": {
+            "visual": "accessory",
+            "eyebrow": "Everyday essentials",
+            "title": "Mobile Accessories",
+            "description": "Discover useful add-ons for your phone and daily routine.",
+            "collection": "mobile-accessories",
+            "link": "shopify://collections/mobile-accessories",
+            "link_label": "Explore accessories"
+          }
+        },
+        "pixel_category": {
+          "type": "category",
+          "settings": {
+            "visual": "pixel",
+            "eyebrow": "Google smartphones",
+            "title": "Google Pixel",
+            "description": "Browse the Google Pixel range.",
+            "collection": "google-pixel",
+            "link": "shopify://collections/google-pixel",
+            "link_label": "Explore Pixel phones"
+          }
+        },
+        "iphone_category": {
+          "type": "category",
+          "settings": {
+            "visual": "iphone",
+            "eyebrow": "Apple smartphones",
+            "title": "Apple iPhones",
+            "description": "Explore Apple iPhone models.",
+            "collection": "apple-iphones",
+            "link": "shopify://collections/apple-iphones",
+            "link_label": "Explore iPhones"
+          }
+        },
+        "motorola_category": {
+          "type": "category",
+          "settings": {
+            "visual": "motorola",
+            "eyebrow": "Motorola smartphones",
+            "title": "Motorola Phones",
+            "description": "Discover Motorola phones for everyday use.",
+            "collection": "motorola-phones",
+            "link": "shopify://collections/motorola-phones",
+            "link_label": "Explore Motorola"
+          }
+        }
+      },
+      "block_order": [
+        "new_phones",
+        "used_phones",
+        "pixel_category",
+        "iphone_category",
+        "motorola_category",
+        "accessories"
+      ],
+      "settings": {
+        "eyebrow": "Shop by category",
+        "heading": "Find what fits your everyday.",
+        "description": "From the latest smartphones to dependable pre-owned devices and useful add-ons.",
+        "soft_background": true
+      }
+    },
+    "why_alhamd": {
+      "type": "alm-benefits",
+      "blocks": {
+        "choice": {
+          "type": "benefit",
+          "settings": {
+            "icon": "spark",
+            "title": "Choice for every day",
+            "description": "Explore new and pre-owned devices alongside useful accessories."
+          }
+        },
+        "details": {
+          "type": "benefit",
+          "settings": {
+            "icon": "details",
+            "title": "Clear product details",
+            "description": "Review the information on each listing before choosing a device."
+          }
+        },
+        "support": {
+          "type": "benefit",
+          "settings": {
+            "icon": "support",
+            "title": "Helpful support",
+            "description": "Reach out with questions when you need a hand choosing."
+          }
+        }
+      },
+      "block_order": [
+        "choice",
+        "details",
+        "support"
+      ],
+      "settings": {
+        "eyebrow": "The AlHamd difference",
+        "heading": "A clearer way to choose your next phone.",
+        "description": "Helpful details and a straightforward shopping experience, from browsing to checkout."
+      }
+    }
+  },
+  "order": [
+    "alm_hero",
+    "alm_trust",
+    "alm_categories",
+    "why_alhamd"
+  ]
+}

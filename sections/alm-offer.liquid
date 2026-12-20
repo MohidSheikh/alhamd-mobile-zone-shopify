@@ -1,0 +1,26 @@
+<section class="alm-offer" aria-labelledby="alm-offer-heading-{{ section.id }}">
+  <div class="alm-container alm-offer__inner">
+    <div class="alm-offer__copy">
+      {% if section.settings.eyebrow != blank %}<p class="alm-section__eyebrow">{{ section.settings.eyebrow | escape }}</p>{% endif %}
+      <h2 class="alm-section__heading" id="alm-offer-heading-{{ section.id }}">{{ section.settings.heading | escape }}</h2>
+      {% if section.settings.description != blank %}<p class="alm-section__intro">{{ section.settings.description | escape }}</p>{% endif %}
+    </div>
+    {% if section.settings.button_label != blank %}
+      <a class="alm-button" href="{{ section.settings.button_link | default: routes.all_products_collection_url }}">{{ section.settings.button_label | escape }} <span aria-hidden="true">→</span></a>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "AlHamd promotion",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Small label", "default": "Special offers" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Make room for your next upgrade." },
+    { "type": "textarea", "id": "description", "label": "Description", "default": "Highlight a current promotion, bundle or seasonal offer here when one is ready." },
+    { "type": "text", "id": "button_label", "label": "Button label", "default": "Explore the store" },
+    { "type": "url", "id": "button_link", "label": "Button link" }
+  ],
+  "presets": [{ "name": "AlHamd promotion" }]
+}
+{% endschema %}

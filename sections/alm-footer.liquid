@@ -1,0 +1,55 @@
+{% assign footer_brand = section.settings.brand_name | default: settings.brand_name | default: shop.name %}
+<section class="alm-footer">
+  <div class="alm-container">
+    <div class="alm-footer__top">
+      <div class="alm-footer__brand">
+        <a class="alm-footer__brand-name" href="{{ routes.root_url }}">{{ footer_brand | escape }}</a>
+        <p>{{ section.settings.tagline | escape }}</p>
+      </div>
+
+      <nav class="alm-footer__column" aria-label="Shop links">
+        <h2>{{ section.settings.shop_heading | escape }}</h2>
+        {% if section.settings.shop_menu != blank %}
+          <ul class="alm-footer__links">
+            {% for link in section.settings.shop_menu.links %}<li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>{% endfor %}
+          </ul>
+        {% else %}
+          <ul class="alm-footer__links">
+            <li><a href="{{ routes.all_products_collection_url }}">All products</a></li>
+            <li><a href="{{ routes.search_url }}">Search</a></li>
+            <li><a href="/pages/contact">Contact</a></li>
+          </ul>
+        {% endif %}
+      </nav>
+
+      <div class="alm-footer__column alm-footer__contact">
+        <h2>{{ section.settings.contact_heading | escape }}</h2>
+        {% if section.settings.contact_email != blank %}<a href="mailto:{{ section.settings.contact_email | escape }}">{{ section.settings.contact_email | escape }}</a>{% endif %}
+        {% if section.settings.contact_phone != blank %}<a href="tel:{{ section.settings.contact_phone | replace: ' ', '' | escape }}">{{ section.settings.contact_phone | escape }}</a>{% endif %}
+        {% if section.settings.contact_address != blank %}<span>{{ section.settings.contact_address | escape | newline_to_br }}</span>{% endif %}
+        {% if section.settings.contact_email == blank and section.settings.contact_phone == blank and section.settings.contact_address == blank %}<a href="/pages/contact">Contact AlHamd Mobile Zone</a>{% endif %}
+      </div>
+    </div>
+    <div class="alm-footer__bottom">
+      <span>© {{ 'now' | date: '%Y' }} {{ footer_brand | escape }}. All rights reserved.</span>
+      <a href="{{ routes.root_url }}">Made for your next upgrade.</a>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "AlHamd footer",
+  "settings": [
+    { "type": "text", "id": "brand_name", "label": "Store name", "default": "AlHamd Mobile Zone" },
+    { "type": "textarea", "id": "tagline", "label": "Brand description", "default": "New and pre-owned mobile phones, plus useful accessories for everyday life." },
+    { "type": "text", "id": "shop_heading", "label": "Shop links heading", "default": "Explore" },
+    { "type": "link_list", "id": "shop_menu", "label": "Shop links menu" },
+    { "type": "text", "id": "contact_heading", "label": "Contact heading", "default": "Get in touch" },
+    { "type": "text", "id": "contact_email", "label": "Public contact email" },
+    { "type": "text", "id": "contact_phone", "label": "Public contact phone" },
+    { "type": "textarea", "id": "contact_address", "label": "Public business address" }
+  ],
+  "presets": [{ "name": "AlHamd footer" }]
+}
+{% endschema %}

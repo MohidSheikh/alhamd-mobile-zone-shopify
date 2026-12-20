@@ -1,0 +1,27 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: This file is managed by the Shopify Theme Editor.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "contact": {
+      "type": "alm-contact",
+      "settings": {
+        "eyebrow": "Customer support",
+        "heading": "Contact AlHamd Mobile Zone",
+        "description": "Questions about a phone, an order, or choosing the right accessory? Send us a message and our team will be glad to help.",
+        "support_heading": "How can we help?",
+        "support_message": "Reach out with your questions. Share a few details and we’ll get back to you through the contact details you provide.",
+        "location": "Karachi, Pakistan",
+        "business_hours": "",
+        "whatsapp_label": "Chat with us on WhatsApp",
+        "form_heading": "Send us a message",
+        "form_message": "Fill in the form below and we’ll be in touch.",
+        "success_message": "Thanks for contacting AlHamd Mobile Zone. Your message has been sent.",
+        "submit_label": "Send message"
+      }
+    }
+  },
+  "order": ["contact"]
+}

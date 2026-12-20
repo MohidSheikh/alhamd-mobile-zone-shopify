@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" fill="none">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e6fbf6"/><stop offset="1" stop-color="#b7e9dd"/></linearGradient><linearGradient id="screen" x2="1" y2="1"><stop stop-color="#145b67"/><stop offset="1" stop-color="#4fae99"/></linearGradient></defs>
+  <rect width="1000" height="560" fill="url(#bg)"/><circle cx="770" cy="150" r="170" fill="#fff" fill-opacity=".4"/><path d="M0 410c193-101 346-75 515-2 167 73 312 78 485-7v159H0z" fill="#138b83" fill-opacity=".1"/>
+  <g transform="translate(420 57) rotate(6 90 220)"><rect width="180" height="426" rx="34" fill="#222b35"/><rect x="8" y="8" width="164" height="410" rx="28" fill="#fbfffd"/><rect x="14" y="14" width="152" height="398" rx="23" fill="url(#screen)"/><circle cx="50" cy="56" r="17" fill="#1d2a31"/><circle cx="50" cy="56" r="9" fill="#c0fff0"/><circle cx="95" cy="56" r="17" fill="#1d2a31"/><circle cx="95" cy="56" r="9" fill="#c0fff0"/><circle cx="140" cy="56" r="17" fill="#1d2a31"/><circle cx="140" cy="56" r="9" fill="#c0fff0"/><path d="M14 272c48-71 101-71 152-1v141H14z" fill="#fff" fill-opacity=".21"/></g>
+</svg>

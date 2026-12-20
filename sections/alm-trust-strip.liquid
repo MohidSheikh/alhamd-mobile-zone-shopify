@@ -1,0 +1,31 @@
+<section class="alm-trust-strip" aria-label="Shopping assurances">
+  <div class="alm-container alm-trust-strip__grid">
+    <div class="alm-trust-strip__item">
+      <span class="alm-trust-strip__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3 19 6v5c0 4.5-2.8 7.8-7 10-4.2-2.2-7-5.5-7-10V6l7-3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <div><strong>{{ section.settings.first_title | escape }}</strong><p>{{ section.settings.first_text | escape }}</p></div>
+    </div>
+    <div class="alm-trust-strip__item">
+      <span class="alm-trust-strip__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v9a2.5 2.5 0 0 1-2.5 2.5H11l-5 4v-4.2A2.5 2.5 0 0 1 4 14.5v-9Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 9h8M8 12.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+      <div><strong>{{ section.settings.second_title | escape }}</strong><p>{{ section.settings.second_text | escape }}</p></div>
+    </div>
+    <div class="alm-trust-strip__item">
+      <span class="alm-trust-strip__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="10" width="16" height="11" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 1 1 8 0v3M12 14v3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+      <div><strong>{{ section.settings.third_title | escape }}</strong><p>{{ section.settings.third_text | escape }}</p></div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "AlHamd trust badges",
+  "settings": [
+    { "type": "text", "id": "first_title", "label": "First badge", "default": "Genuine products" },
+    { "type": "text", "id": "first_text", "label": "First badge detail", "default": "Clear product details to help you choose." },
+    { "type": "text", "id": "second_title", "label": "Second badge", "default": "Customer support" },
+    { "type": "text", "id": "second_text", "label": "Second badge detail", "default": "Get help with product questions." },
+    { "type": "text", "id": "third_title", "label": "Third badge", "default": "Secure shopping" },
+    { "type": "text", "id": "third_text", "label": "Third badge detail", "default": "Checkout is handled by Shopify." }
+  ],
+  "presets": [{ "name": "AlHamd trust badges" }]
+}
+{% endschema %}
